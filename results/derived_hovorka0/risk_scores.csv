@@ -1,0 +1,11 @@
+Patient,Role,HypoEventsPerWeek,GMI,HypoPts,GlyPts,RiskScore,RiskCategory
+adult#001,adult,0.0,6.616199083033315,0.0,0.0,3.5,moderate
+adult#002,adult,0.0,6.656983528329523,0.0,0.0,3.5,moderate
+adult#003,adult,0.0,6.7016381169174375,0.0,0.0,3.5,moderate
+adult#004,adult,0.0,6.750236615382585,0.0,0.0,3.5,moderate
+adult#005,adult,0.0,6.767603208615361,0.0,0.0,3.5,moderate
+adult#006,adult,0.0,6.7897874035019745,0.0,0.0,3.5,moderate
+adult#007,adult,0.0,6.7983946550727214,0.0,0.0,3.5,moderate
+adult#008,adult,0.0,6.837847070840514,0.0,0.0,3.5,moderate
+adult#009,adult,0.0,6.883262137301399,0.0,0.0,3.5,moderate
+adult#010,adult,0.0,6.918796149719833,0.0,0.0,3.5,moderate

@@ -1,0 +1,17 @@
+ID,Family,Population,Guideline content (paraphrased),Source (printed page),Implementation,Status
+B-A1,basal,adult,Lower basal 20--40\% in the last 3--4~h of the fast,"Ch9 Table 7 / Sec 1.8.3, pp.190-191",Adults: cut of 20/30/40\% (GL/GM/GU) over the last 3/3.5/4~h before iftar,Guideline range; point within range is a study choice
+B-A2,basal,adult,Raise basal 10--30\% in the first few hours after iftar,"Ch9 Table 7 / Sec 1.8.3, pp.190-191",Adults: increase of 10/20/30\% for 3~h after iftar,Guideline range; 3-h duration is a study choice
+B-Y1,basal,adolescent,Lower basal 20--35\% in the last 4--5~h before iftar,"Ch9 Figure 3, p.185",Adolescents and children: cut of 20/27.5/35\% over the last 4/4.5/5~h before iftar,Guideline range; use for children is a study choice
+B-Y2,basal,adolescent,Raise basal 10--30\% from iftar to midnight,"Ch9 Figure 3, p.185",Adolescents and children: increase of 10/20/30\% from iftar to midnight,Guideline range; use for children is a study choice
+BO-1,bolus,all,Keep the usual insulin-to-carbohydrate ratio for meals,"Ch9 Sec 1.7.4 / Table 7, pp.184,191","Meal bolus = carbohydrate / ICR, delivered over the meal duration",Guideline
+BO-2,bolus,all,"Corrections by sensitivity factor, not more often than every 3~h","Ch9 Sec 1.7.2, p.179","Correction only if CGM $\geq$300~mg/dL: min(1~U, (CGM$-$250)/ISF), $\geq$4~h apart",Inherited simulator rule; stricter than guideline
+BF-1,break-fast,all,Break the fast if glucose $<$70~mg/dL,"Ch9 Sec 1.9, p.191",First reading $<$70~mg/dL in the scheduled fast marks the day; meals unchanged,Guideline threshold; single reading and no behavior change are study choices
+BF-2,break-fast,all,Re-check within 1~h if glucose 70--90~mg/dL,"Ch9 Sec 1.9, p.191","Re-check prompt if 70--90~mg/dL, logged at most once per hour",Guideline; logged only
+BF-3,break-fast,all,Break the fast if glucose $>$300~mg/dL,"Ch9 Sec 1.9, p.191",First reading $>$300~mg/dL in the scheduled fast marks the day; meals unchanged,Guideline threshold; single reading and no behavior change are study choices
+SIM-SUSP,simulator,all,-- (not in guideline),Simulation assumption,Basal and any bolus due are suspended while CGM $<$70~mg/dL,Simulation assumption; not logged event by event
+SIM-RESCUE,simulator,all,-- (not in guideline),Simulation assumption,15~g carbohydrate over 15~min when CGM $<$70~mg/dL; repeat after 15~min,Simulation assumption; all arms and periods
+NE-1,basal,all,Pump users may try suspending the pump if glucose falls below 90~mg/dL,"Ch9 key recommendations, p.174",Main runs: suspension below 70~mg/dL only (SIM-SUSP). Secondary run: no insulin while 70 $\leq$ CGM $<$90~mg/dL during the fast,Optional advice; tested in a secondary analysis
+NE-2,basal,all,Low-glucose suspend and predictive low-glucose suspend pumps can be used,"Ch9 Sec 1.7.5, p.185",Not encoded; no predictive suspend,Device feature; not tested
+NE-3,bolus,all,High-fat iftar meals may need an extended or combination bolus,"Ch9 Sec 1.7.4 / Figure 3, pp.184-185",Not encoded; meal bolus over the meal duration in all arms,Optional advice; not tested
+NE-4,break-fast,all,Break the fast with symptoms of hypoglycemia or acute illness,"Ch9 Sec 1.9, p.191",Not encoded,Virtual patients have no symptoms
+NE-5,break-fast,all,Thresholds may be individualized in previously well-controlled people,"Ch9 Sec 1.9, p.191",Not encoded; fixed thresholds,Optional advice

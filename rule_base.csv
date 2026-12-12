@@ -1,0 +1,12 @@
+rule_id,family,population,rule,source_in_IDF_DAR_2021
+B-A1,basal,adult,Reduce basal rate by 20-40% in the last 3-4 h of the fast,"Ch9 Table 7 / Sec 1.8.3, pp.190-191"
+B-A2,basal,adult,Increase basal rate by 10-30% in the first few hours after Iftar,"Ch9 Table 7 / Sec 1.8.3, pp.190-191"
+B-Y1,basal,adolescent,Reduce basal rate by 20-35% in the last 4-5 h before Iftar,"Ch9 Figure 3, p.185"
+B-Y2,basal,adolescent,Increase basal rate by 10-30% from Iftar until midnight,"Ch9 Figure 3, p.185"
+BO-1,bolus,all,Meal bolus from usual insulin-to-carbohydrate ratio,"Ch9 Sec 1.7.4 / Table 7, pp.184,191"
+BO-2,bolus,all,Correction bolus by ISF; not more often than every 3 h,"Ch9 Sec 1.7.2, p.179"
+BF-1,break_fast,all,Break the fast if glucose < 70 mg/dL,"Ch9 Sec 1.9, p.191"
+BF-2,break_fast,all,Re-check within 1 h if glucose 70-90 mg/dL,"Ch9 Sec 1.9, p.191"
+BF-3,break_fast,all,Break the fast if glucose > 300 mg/dL,"Ch9 Sec 1.9, p.191"
+SIM-SUSP,simulator,all,Suspend basal and bolus while CGM < 70 mg/dL (inherited from MED-01),Simulation assumption
+SIM-RESCUE,simulator,all,15 g fast-acting carbohydrate over 15 min when CGM < 70 mg/dL; repeat if still < 70 mg/dL after 15 min,Simulation assumption

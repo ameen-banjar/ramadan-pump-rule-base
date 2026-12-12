@@ -1,0 +1,41 @@
+{
+  "n_patients_total": 10,
+  "n_complete": 10,
+  "excluded": [],
+  "H2": {
+    "Share": 0.0,
+    "CI_low": 0.0,
+    "CI_high": 0.0,
+    "HypoSamplesFast": 33,
+    "PatientsWithFastHypo": 8,
+    "Supported": false
+  },
+  "H4": {
+    "rho": NaN,
+    "CI_low": NaN,
+    "CI_high": NaN,
+    "n": 10,
+    "ScoreCounts": {
+      "moderate": 10
+    }
+  },
+  "H3_relevant_any": false,
+  "H3_detail": [
+    {
+      "Group": "adult",
+      "Outcome": "TIR",
+      "MeanDiff": -0.5638888888888886,
+      "CI_low": -1.1055729166666655,
+      "CI_high": -0.09998263888888498,
+      "Relevant": false
+    },
+    {
+      "Group": "adult",
+      "Outcome": "TBR70_fast",
+      "MeanDiff": -0.0011111111111111118,
+      "CI_low": -0.014444444444444444,
+      "CI_high": 0.012222222222222221,
+      "Relevant": false
+    }
+  ]
+}

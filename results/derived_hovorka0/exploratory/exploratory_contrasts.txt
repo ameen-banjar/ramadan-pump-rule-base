@@ -1,0 +1,7 @@
+TBR_night: GM-GM-noRise = 0.71 (95% CI 0.48 to 0.92), n=10
+TBR_night: GM-G0 = 0.43 (95% CI 0.30 to 0.54), n=10
+TBR_evening: GM-GM-noRise = 0.00 (95% CI 0.00 to 0.00), n=10
+BreakDays_sustained: GM-G0 = 0.00 (95% CI 0.00 to 0.00), n=10
+BreakDays_sustained: F80-G0 = 0.00 (95% CI 0.00 to 0.00), n=10
+TBR_fast_BG: GM-G0 = 0.00 (95% CI 0.00 to 0.00), n=10
+TIR_BG: GM-G0 = -0.36 (95% CI -0.83 to 0.24), n=10

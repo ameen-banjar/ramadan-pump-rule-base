@@ -1,0 +1,78 @@
+{
+  "n_patients_total": 30,
+  "n_complete": 27,
+  "excluded": [
+    "adolescent#007",
+    "adolescent#008",
+    "child#008"
+  ],
+  "H2": {
+    "Share": 0.06824925816023739,
+    "CI_low": 0.025685413330961276,
+    "CI_high": 0.10995972646746927,
+    "HypoSamplesFast": 4718,
+    "PatientsWithFastHypo": 25,
+    "Supported": false
+  },
+  "H4": {
+    "rho": 0.7247032708810625,
+    "CI_low": 0.5030992502566258,
+    "CI_high": 0.8598143630063034,
+    "n": 27,
+    "ScoreCounts": {
+      "high": 22,
+      "moderate": 8
+    }
+  },
+  "H3_relevant_any": true,
+  "H3_detail": [
+    {
+      "Group": "child",
+      "Outcome": "TIR",
+      "MeanDiff": -5.347222222222217,
+      "CI_low": -7.279320987654318,
+      "CI_high": -3.7098572530864113,
+      "Relevant": true
+    },
+    {
+      "Group": "child",
+      "Outcome": "TBR70_fast",
+      "MeanDiff": 0.04600736430135196,
+      "CI_low": -0.12808276579591102,
+      "CI_high": 0.25131881253688804,
+      "Relevant": false
+    },
+    {
+      "Group": "adolescent",
+      "Outcome": "TIR",
+      "MeanDiff": -4.0885416666666625,
+      "CI_low": -5.973958333333329,
+      "CI_high": -2.338433159722225,
+      "Relevant": false
+    },
+    {
+      "Group": "adolescent",
+      "Outcome": "TBR70_fast",
+      "MeanDiff": 0.14180961270838394,
+      "CI_low": 0.01750882326489874,
+      "CI_high": 0.26949122034067674,
+      "Relevant": false
+    },
+    {
+      "Group": "adult",
+      "Outcome": "TIR",
+      "MeanDiff": -2.9638888888888886,
+      "CI_low": -4.734722222222222,
+      "CI_high": -1.5298611111111113,
+      "Relevant": false
+    },
+    {
+      "Group": "adult",
+      "Outcome": "TBR70_fast",
+      "MeanDiff": 0.018757239151650104,
+      "CI_low": -0.031442352513528914,
+      "CI_high": 0.05682872744408945,
+      "Relevant": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archived release."
+title: "Explainable rule base for the 2021 IDF-DAR Ramadan insulin-pump recommendations: code and derived data"
+version: "v1.0.0"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/ameen-banjar/ramadan-pump-rule-base"
+authors:
+  - family-names: Banjar
+    given-names: "Haneen R."
+    affiliation: "King Abdulaziz University"
+    orcid: "https://orcid.org/0000-0003-4475-4878"
+  - family-names: Banjar
+    given-names: Ameen
+    affiliation: "University of Jeddah"
+    orcid: "https://orcid.org/0000-0002-0871-5153"
+keywords: [Ramadan, type 1 diabetes, insulin pump, clinical practice guidelines, rule-based system, explainable decision support, virtual patients]
