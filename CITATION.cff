@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the archived release."
 title: "Explainable rule base for the 2021 IDF-DAR Ramadan insulin-pump recommendations: code and derived data"
-version: "v1.1.0"
+version: "v1.1.1"
 date-released: "2026-12-27"
 license: MIT
 repository-code: "https://github.com/ameen-banjar/ramadan-pump-rule-base"

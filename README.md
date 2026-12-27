@@ -22,6 +22,7 @@ These are mechanistic in-silico results. They are not dosing advice.
 | `code/night_modelglucose_check.py` | Night-time TBR on CGM versus noise-free model glucose |
 | `code/run_sensitivity.py` | Sensitivity re-runs of GM versus G0: basal suspension separated from meal-bolus handling (`--decouple`), and a deliberately over-titrated basal rate (`--basal-factor`) |
 | `code/analyze_sensitivity.py` | Contrasts for a sensitivity re-run, with the tests and resample counts of `analyze.py` |
+| `code/compute_withheld_insulin.py` | Scheduled meal insulin withheld by the hypoglycemia suspension rule, by arm and meal (Supplementary Table S2c) |
 | `code/make_figures.py`, `code/make_supplementary.py` | Figures and supplementary tables |
 | `results/derived/` | Primary run (sensor seed 0, fixed meals) |
 | `results/derived_seed1/`, `results/derived_seed2/` | Two further CGM sensor seeds |
