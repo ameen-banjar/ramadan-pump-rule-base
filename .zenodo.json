@@ -1,11 +1,27 @@
 {
   "title": "Explainable rule base for the 2021 IDF-DAR Ramadan insulin-pump recommendations: code and derived data",
   "upload_type": "software",
-  "description": "Code, rule base, and derived data for an in-silico study that encodes the insulin-pump recommendations, break-the-fast criteria, and risk score of the IDF-DAR Practical Guidelines 2021 as source-linked rules and executes them on UVA/Padova (simglucose) and Hovorka virtual patients with type 1 diabetes. Mechanistic results; not dosing advice.",
+  "description": "Code, rule base, and derived data for an in-silico study that encodes the insulin-pump recommendations, break-the-fast criteria, and risk score of the IDF-DAR Practical Guidelines 2021 as source-linked rules and executes them on UVA/Padova (simglucose) and Hovorka virtual patients with type 1 diabetes. Version 1.1.0 adds two sensitivity re-runs of the midpoint comparison, one with the hypoglycemia suspension applied to basal delivery alone and one with the basal rate set 25 percent above each patient's model steady state, with their per-patient metrics and contrasts. Mechanistic results; not dosing advice.",
   "creators": [
-    {"name": "Banjar, Haneen R.", "affiliation": "King Abdulaziz University", "orcid": "0000-0003-4475-4878"},
-    {"name": "Banjar, Ameen", "affiliation": "University of Jeddah", "orcid": "0000-0002-0871-5153"}
+    {
+      "name": "Banjar, Haneen R.",
+      "affiliation": "King Abdulaziz University",
+      "orcid": "0000-0003-4475-4878"
+    },
+    {
+      "name": "Banjar, Ameen",
+      "affiliation": "University of Jeddah",
+      "orcid": "0000-0002-0871-5153"
+    }
   ],
   "license": "MIT",
-  "keywords": ["Ramadan", "type 1 diabetes", "insulin pump", "clinical practice guidelines", "rule-based system", "explainable decision support", "virtual patients"]
+  "keywords": [
+    "Ramadan",
+    "type 1 diabetes",
+    "insulin pump",
+    "clinical practice guidelines",
+    "rule-based system",
+    "explainable decision support",
+    "virtual patients"
+  ]
 }

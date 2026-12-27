@@ -1,0 +1,74 @@
+{
+  "source": "results/derived_overbasal/patient_arm_metrics.csv",
+  "n": 28,
+  "seed": 20260218,
+  "restricted_to_primary_28": true,
+  "terminal_runs": [
+    {
+      "Patient": "adolescent#007",
+      "Arm": "G0",
+      "Days": 12
+    },
+    {
+      "Patient": "adolescent#007",
+      "Arm": "GM",
+      "Days": 12
+    }
+  ],
+  "means": {
+    "TBR70_fast": {
+      "G0": 3.879,
+      "GM": 3.64
+    },
+    "TIR": {
+      "G0": 78.268,
+      "GM": 76.066
+    },
+    "BreakDays": {
+      "G0": 25.25,
+      "GM": 24.929
+    },
+    "TBR70": {
+      "G0": 3.698,
+      "GM": 3.841
+    },
+    "TAR250": {
+      "G0": 4.394,
+      "GM": 5.299
+    },
+    "Rescues": {
+      "G0": 129.429,
+      "GM": 133.536
+    }
+  },
+  "GM-G0_TBR70_fast": {
+    "difference": -0.2385,
+    "ci_low": -0.4004,
+    "ci_high": -0.0853,
+    "permutation_p": 0.0062
+  },
+  "GM-G0_TIR": {
+    "difference": -2.2019,
+    "ci_low": -3.27,
+    "ci_high": -1.3614,
+    "permutation_p": 0.0001
+  },
+  "GM-G0_BreakDays": {
+    "difference": -0.3214,
+    "ci_low": -0.6071,
+    "ci_high": -0.0714,
+    "permutation_p": 0.0609
+  },
+  "GM-G0_TBR70": {
+    "difference": 0.1426,
+    "ci_low": 0.0439,
+    "ci_high": 0.2537,
+    "permutation_p": 0.0109
+  },
+  "GM-G0_TAR250": {
+    "difference": 0.9053,
+    "ci_low": 0.4343,
+    "ci_high": 1.4256,
+    "permutation_p": 0.001
+  }
+}
